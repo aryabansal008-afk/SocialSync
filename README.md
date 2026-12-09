@@ -13,3 +13,4 @@ A Python based social network data analysis project that works with JSON data to
 
 - Python
 - JSON
+- Jupyter Notebook
