@@ -1,7 +1,4 @@
-
-
 <div align="center">
-
 # SocialSync
 
 ### Social Network Analysis & Recommendation System
@@ -21,11 +18,11 @@
 
 ## Overview
 
-**SocialSync** is a Python-based social network analytics and recommendation system that explores the underlying recommendation mechanisms behind modern social networking platforms.
+**SocialSync** is a Python based social network analytics and recommendation system that explores the underlying recommendation mechanisms behind modern social networking platforms.
 
-It models users, friendships and page interactions using structured JSON datasets, then applies graph-based traversal and shared-interest scoring to identify potential connections and recommend relevant content.
+It models users, friendships and page interactions using structured JSON datasets, then applies graph based traversal and shared interest scoring to identify potential connections and recommend relevant content.
 
-The project implements transparent, rule-based recommendation algorithms from scratch using Python's built-in data structures, without relying on external machine learning frameworks.
+The project implements transparent, rule based recommendation algorithms from scratch using Python's built in data structures, without relying on external machine learning frameworks.
 
 ## Key Features
 
@@ -46,7 +43,7 @@ The project implements transparent, rule-based recommendation algorithms from sc
 | Python 3 | Core algorithms, data processing and recommendation logic |
 | Jupyter Notebook | Interactive development and experimentation |
 | JSON | Structured social network data storage |
-| Dictionaries & Sets | ID-based lookups, deduplication and similarity computation |
+| Dictionaries & Sets | ID based lookups, deduplication and similarity computation |
 | Graph Algorithms | Adjacency representation and neighborhood exploration |
 | Collaborative Filtering | Personalized page recommendations |
 
@@ -69,7 +66,7 @@ The preprocessing and recommendation notebooks currently operate as independent 
 
 ## Recommendation Logic
 
-### 01. Graph-Based Friend Recommendation
+### 01. Graph Based Friend Recommendation
 
 The `people_you_may_know()` algorithm models friendship relationships as an adjacency map, where each user is represented as a node and friendships represent edges.
 
@@ -116,7 +113,7 @@ Output:
 
 Sara is recommended to Amit because they share Priya as a mutual connection.
 
-### 02. Shared-Interest Page Recommendation
+### 02. Shared Interest Page Recommendation
 
 The `pages_you_might_like()` algorithm implements a user-based collaborative filtering approach using page interactions as implicit feedback.
 
@@ -208,34 +205,6 @@ The social network dataset consists of two primary collections: `users` and `pag
 
 Friendships and page interactions are represented through unique numeric identifiers, enabling efficient relationship mapping and interest-based comparisons.
 
-## Repository Structure
-
-```text
-SocialSync/
-│
-├── README.md
-│
-├── codebook_data.json
-│   └── Reference social network dataset
-│
-├── unordered_data.json
-│   └── Raw dataset containing inconsistencies
-│
-├── unorder_cleaning.json
-│   └── Processed and cleaned dataset
-│
-├── display_people.ipynb
-│   └── Social network exploration
-│
-├── unorder_cleaning.ipynb
-│   └── Data preprocessing and cleaning
-│
-├── mutual_friends.ipynb
-│   └── Graph-based friend recommendation
-│
-└── recommended_pages.ipynb
-    └── Collaborative filtering implementation
-```
 
 ## Getting Started
 
@@ -293,17 +262,6 @@ python -m notebook
 
 Select an available Python 3 kernel and execute the notebooks from the repository directory.
 
-## Explore the Notebooks
-
-| Notebook | Description |
-| :--- | :--- |
-| [display_people.ipynb](display_people.ipynb) | Explore users, friendships and page interactions. |
-| [unorder_cleaning.ipynb](unorder_cleaning.ipynb) | Perform data cleaning and preprocessing. |
-| [mutual_friends.ipynb](mutual_friends.ipynb) | Generate graph-based friend recommendations. |
-| [recommended_pages.ipynb](recommended_pages.ipynb) | Generate personalized page recommendations. |
-
-No external APIs, databases or API keys are required.
-
 ## Core Concepts
 
 SocialSync demonstrates the practical application of several computer science and data science fundamentals:
@@ -330,27 +288,6 @@ The fundamental algorithms implemented in SocialSync can be extended to support:
 - Interest-based matchmaking
 - Customer personalization systems
 - Social graph analytics
-
-## Future Roadmap
-
-SocialSync is currently a notebook-based recommendation system prototype. Future development will focus on improving recommendation quality, scalability and accessibility.
-
-- [x] JSON-based data ingestion
-- [x] Data cleaning and preprocessing
-- [x] Social relationship mapping
-- [x] Mutual-friend recommendation algorithm
-- [x] Shared-interest recommendation algorithm
-- [ ] Friendship reference validation
-- [ ] Positive-score filtering and deterministic tie-breaking
-- [ ] Jaccard similarity and cosine similarity
-- [ ] Integrated data preprocessing pipeline
-- [ ] Graph visualization using NetworkX
-- [ ] Automated testing and validation
-- [ ] Recommendation evaluation using Precision@K and Recall@K
-- [ ] REST API integration using FastAPI
-- [ ] Interactive analytics dashboard
-- [ ] Database integration
-- [ ] Scalable recommendation architecture
 
 ## Contributing
 
