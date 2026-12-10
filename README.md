@@ -1,4 +1,5 @@
 <div align="center">
+    
 # SocialSync
 
 ### Social Network Analysis & Recommendation System
