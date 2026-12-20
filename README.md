@@ -183,7 +183,7 @@ flowchart LR
 
 ## Dataset Structure
 
-The social network dataset consists of two primary collections: `users` and `pages`.
+The social network dataset consists of two primary collections : `users` and `pages`.
 
 ```json
 {
