@@ -34,7 +34,7 @@ The project implements transparent, rule based recommendation algorithms from sc
 | **Network Exploration** | Explore user profiles, existing connections, liked pages and the page catalog. |
 | **People You May Know** | Discover friends-of-friends and rank candidates by mutual connections. |
 | **Pages You Might Like** | Recommend unseen pages using shared-interest similarity. |
-| **Collaborative Filtering** | Implement user-based recommendation logic using implicit feedback. |
+| **Collaborative Filtering** | Implement user based recommendation logic using implicit feedback. |
 | **Notebook-Based Analysis** | Explore individual operations through executable Jupyter notebooks. |
 
 ## Tech Stack
